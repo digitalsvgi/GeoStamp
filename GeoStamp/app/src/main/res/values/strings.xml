@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">GeoStamp</string>
+    <string name="gallery">Photos</string>
+    <string name="settings">Settings</string>
+    <string name="empty_gallery">No photos yet</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_confirm">Delete this photo?</string>
+    <string name="saved">Saved to Pictures/GeoStamp</string>
+    <string name="save_failed">Could not save photo</string>
+    <string name="need_permissions">Camera permission is needed to take photos</string>
+    <string name="show_address">Address</string>
+    <string name="show_coords">Latitude / longitude</string>
+    <string name="show_time">Date and time</string>
+    <string name="show_altitude">Altitude</string>
+    <string name="dms_format">Degrees-minutes-seconds format</string>
+    <string name="note_hint">Custom note (optional)</string>
+    <string name="stamp_fields">Stamp contents</string>
+    <string name="about">No ads. No tracking. No internet permission. Photos stay on your device.</string>
+</resources>

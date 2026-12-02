@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/stamp_fields"
+            android:textColor="@color/brand"
+            android:textStyle="bold" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/show_address" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swCoords"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/show_coords" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/show_time" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swAltitude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/show_altitude" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/swDms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/dms_format" />
+
+        <EditText
+            android:id="@+id/note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/note_hint"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:maxLength="80" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/about" />
+    </LinearLayout>
+</ScrollView>
